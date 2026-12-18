@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create news</title>
+</head>
+<body>
+    <h2>Create news</h2>
+    <form action="/news/create/" method="post">
+        {% csrf_token %}
+        <label for="title">Title: </label>
+        <input id="title" type="text" name="title">
+        <label for="text">Text: </label>
+        <textarea id="text" name="text"></textarea>
+        <input type="submit" value="Add">
+    </form>
+    <a target="_blank" href="/news/">Back to main page</a>
+</body>
+</html>

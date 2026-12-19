@@ -1,5 +1,7 @@
 # HyperNews Portal
 
+[![Tests](https://github.com/vladsu-dev/hypernews-portal/actions/workflows/tests.yml/badge.svg)](https://github.com/vladsu-dev/hypernews-portal/actions/workflows/tests.yml)
+
 Веб-портал новостей на Django: лента с группировкой по датам, поиск по заголовкам, просмотр и публикация новостей. Данные хранятся в JSON-файле, как в учебном проекте, — отдельная СУБД не требуется.
 
 Проект выполнен в рамках курса **Python Developer** на [Hyperskill](https://hyperskill.org/) (проект *HyperNews Portal*).
@@ -73,3 +75,7 @@ python manage.py test
 - работать с JSON как с простым хранилищем и безопасно проверять входные данные.
 
 > После выполнения задания на Hyperskill файл `news.json` был приведён к виду, пригодному для локального демо.
+
+## Лицензия
+
+[MIT](LICENSE) © 2026 Vladislav Subarev.

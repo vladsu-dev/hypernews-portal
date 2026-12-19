@@ -57,6 +57,11 @@ class NewsPortalTests(TestCase):
         self.assertContains(response, 'A star is born')
         self.assertNotContains(response, 'News 1')
 
+    def test_search_is_case_insensitive(self):
+        response = self.client.get('/news/', {'q': 'STAR'})
+        self.assertContains(response, 'A star is born')
+        self.assertNotContains(response, 'News 1')
+
     def test_article_page_and_missing_article(self):
         response = self.client.get('/news/9234732/')
         self.assertContains(response, 'A new star appeared in the sky.')

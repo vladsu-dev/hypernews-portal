@@ -21,7 +21,8 @@ def news_list(request):
     query = request.GET.get('q', '')
     news = _load_news()
     if query:
-        news = [item for item in news if query in item.get('title', '')]
+        query_lower = query.lower()
+        news = [item for item in news if query_lower in item.get('title', '').lower()]
     # Within a date the titles are sorted alphabetically, dates are newest first.
     news.sort(key=lambda item: item.get('title', ''))
     news.sort(key=lambda item: item.get('created', ''), reverse=True)
